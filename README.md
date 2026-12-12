@@ -19,3 +19,4 @@ Claude Academy「Claude Code 101」(日本語版)の学習記録。
 | 03 日常のワークフロー | L07 コードレビュー | `notes/03_daily-workflow/L07_code-review.md` |
 | 04 Claude Codeをカスタマイズする | L08 CLAUDE.mdファイル | `notes/04_customize/L08_claude-md-file.md` |
 | 04 Claude Codeをカスタマイズする | L09 サブエージェント | `notes/04_customize/L09_subagents.md` |
+| 04 Claude Codeをカスタマイズする | L10 Skills | `notes/04_customize/L10_skills.md` |
