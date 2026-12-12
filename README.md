@@ -16,3 +16,4 @@ Claude Academy「Claude Code 101」(日本語版)の学習記録。
 | 02 最初のプロンプト | L04 はじめてのプロンプト | `notes/02_first-prompt/L04_your-first-prompt.md` |
 | 03 日常のワークフロー | L05 探索 → 計画 → コード → コミット | `notes/03_daily-workflow/L05_explore-plan-code-commit.md` |
 | 03 日常のワークフロー | L06 コンテキスト管理 | `notes/03_daily-workflow/L06_context-management.md` |
+| 03 日常のワークフロー | L07 コードレビュー | `notes/03_daily-workflow/L07_code-review.md` |
