@@ -4,7 +4,7 @@
 - セクション: 01 Claude Codeとは?
 - 出典: https://academy.claude.com/ja/courses/claude-code-101/how-claude-code-works
 - 読了日: 2026-12-12
-- 前: L01 Claude Codeとは? / 次: (インストールは実施済みのため省略)→ はじめてのプロンプト
+- 前: L01 Claude Codeとは? / 次: L03 Claude Codeのインストール
 - 凡例: 「ページの内容」はコースの記載、「【補足】」は学習者と Claude の整理で、公式の記載ではない
 - 注意: 本文は要約。権限の記述は設計判断の根拠になるので、原文を出典で確認する。試験の範囲は公式試験ガイドの記載だけを根拠にする
 
