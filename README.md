@@ -11,3 +11,4 @@ Claude Academy「Claude Code 101」(日本語版)の学習記録。
 | セクション | レッスン | ファイル |
 |---|---|---|
 | 01 Claude Codeとは? | L01 Claude Codeとは? | `notes/01_what-is-claude-code/L01_what-is-claude-code.md` |
+| 01 Claude Codeとは? | L02 Claude Codeの仕組み | `notes/01_what-is-claude-code/L02_how-claude-code-works.md` |
