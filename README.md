@@ -14,3 +14,4 @@ Claude Academy「Claude Code 101」(日本語版)の学習記録。
 | 01 Claude Codeとは? | L02 Claude Codeの仕組み | `notes/01_what-is-claude-code/L02_how-claude-code-works.md` |
 | 02 最初のプロンプト | L03 Claude Codeのインストール | `notes/02_first-prompt/L03_installing-claude-code.md` |
 | 02 最初のプロンプト | L04 はじめてのプロンプト | `notes/02_first-prompt/L04_your-first-prompt.md` |
+| 03 日常のワークフロー | L05 探索 → 計画 → コード → コミット | `notes/03_daily-workflow/L05_explore-plan-code-commit.md` |
