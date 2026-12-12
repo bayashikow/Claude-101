@@ -1,1 +1,13 @@
-# Claude-101
+# Claude Code 101 学習ノート
+
+Claude Academy「Claude Code 101」(日本語版)の学習記録。
+
+- コース: https://academy.claude.com/ja/courses/claude-code-101
+- 凡例: 「ページの内容」はコースの記載、「【補足】」は学習者と Claude の整理で、公式の記載ではない
+- 注意: コース教材(zip・ノートブック等)は置かない。APIキーも置かない
+
+## 索引
+
+| セクション | レッスン | ファイル |
+|---|---|---|
+| 01 Claude Codeとは? | L01 Claude Codeとは? | `notes/01_what-is-claude-code/L01_what-is-claude-code.md` |
